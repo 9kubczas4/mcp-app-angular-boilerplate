@@ -1,0 +1,24 @@
+{
+  "name": "mcp-hello-world-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Hello World MCP App: a single MCP server that exposes one tool and serves an Angular UI as an MCP App resource.",
+  "workspaces": [
+    "server",
+    "ui"
+  ],
+  "scripts": {
+    "build": "npm run build -w server && npm run build -w ui",
+    "start": "npm run start -w server"
+  },
+  "dependencies": {
+    "@angular/compiler": "^22.0.0-rc.1",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "overrides": {
+    "zod": "3.25.76"
+  }
+}
